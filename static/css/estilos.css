@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e0f7fa;
+  text-align: center;
+  padding: 2rem;
+}
+
+form {
+  margin-bottom: 1.5rem;
+}
+
+.weather-card {
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  background-size: cover;
+  background-position: center;
+  min-height: 300px;
+  max-width: 400px;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.5); /* fondo semitransparente para legibilidad */
+  color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.overlay h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.overlay p {
+  font-size: 1.1rem;
+  margin: 0.3rem 0;
+}
+oscar2025

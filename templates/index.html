@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clima</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+    <h1 class="titulo">**C L I M A**</h1>
+
+    <form method="POST">
+        <label for="city">Ciudad:</label>
+        <input type="text" id="city" name="city" required>
+        <button type="submit">Consultar</button>
+    </form>
+
+    {% if weather %}
+    <div class="weather-card" 
+         style="background-image: url('{{ url_for('static', filename='img/' ~ weather.imagen) }}');">
+        <div class="overlay">
+            <h2>{{ weather.ciudad }}, {{ weather.pais }}</h2>
+            <p>Temperatura: {{ weather.temperatura|round(1) }} °C</p>
+            <p>Clima: {{ weather.descripcion }}</p>
+            <p>Humedad: {{ weather.humedad }} %</p>
+            <p>Viento: {{ weather.viento }} m/s</p>
+            <p>Presión: {{ weather.presion }} hPa</p>
+        </div>
+    </div>
+    {% endif %}
+
+    {% if error %}
+    <p style="color:red;">{{ error }}</p>
+    {% endif %}
+</body>
+</html>

@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      OPENWEATHER_API_KEY: 6fccba422543bbd5021355e6502512e6
